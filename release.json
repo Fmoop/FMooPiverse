@@ -37,7 +37,9 @@
     "host": {"platform": "Linux x86_64", "seeds": [31, 84, 1034, 1234, 8080], "checks_passed_per_seed": 19, "checks_per_seed": 19},
     "regression_vs_1_0_1037": {"identical_samples": 1093632, "identical_ui_renders": 58, "matching_automation_blocks": 2560},
     "target_firmware": "3.11.0",
-    "hardware_validated": false,
+    "hardware_validated": true,
+    "tested_firmware": "3.11.0",
+    "hardware_test_date": "2027-01-01",
     "hardware_status": "hardware-tests.json",
     "confirmed_tests": "tested.json"
   }

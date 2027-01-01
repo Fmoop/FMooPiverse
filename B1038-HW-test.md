@@ -1,5 +1,9 @@
 # B1038 · Geräteprüfung
-Ausstehend auf Akai Force und MPC One Gen2 (Ziel 3.11.0).
+FMooP hat für den 01.01.2027 beide Hardwaretests als bestanden bestätigt:
+Akai Force und MPC One Gen2, jeweils mit Firmware 3.11.0.
+Die [Testergebnisse](tested.json) gelten für B1038. Die folgende Checkliste
+beschreibt den Prüfablauf und enthält keine Einzelmesswerte.
+
 Gerät, Firmware, Samplerate, Puffer, Projekttyp und Abweichungen notieren.
 Mit niedrigem Abhörpegel und gesicherter Projektkopie beginnen.
 

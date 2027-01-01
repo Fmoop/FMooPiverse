@@ -4,7 +4,7 @@ FMooPiverse by **FMooP** is a performance instrument for Akai Force and MPC One 
 
 [Download B1038](https://github.com/Fmoop/FMooPiverse/releases/download/v1.0.1038/FMooPiverse-1.0.1038-mpc-sdk.zip) · [Release notes](https://github.com/Fmoop/FMooPiverse/releases/tag/v1.0.1038) · [Open MPC Catalog](https://open-mpc.github.io/p/fmoopiverse.html)
 
-**Hardware validation is pending for B1038.** Firmware 3.11.0 is the test target on both devices. For live use, stay with the [last hardware-confirmed build, B1035](https://github.com/Fmoop/FMooPiverse/releases/tag/v1.0.1035), until you have checked your projects on the new build.
+**B1038 passed hardware tests on Akai Force and MPC One Gen2.** FMooP confirmed both results on January 1, 2027, with firmware 3.11.0. See the [device test records](tested.json).
 
 ![B1038 MAIN with the ÜBEL&GEMEIN macro controls and MewdyFX](fmoopiverse.png)
 
@@ -29,10 +29,10 @@ MAIN now mirrors the selected synth: two rows of encoders for ÜBEL&GEMEIN B1038
 
 The SDK 1.2 instrument uses UID `FmPv`, 1,179 parameters and stereo output. The SDK validator and both OpenMPC package checks passed. Linux host tests do not establish performance on ARM devices.
 
-| Device | Binary | Firmware target | B1038 device result |
+| Device | Binary | Tested firmware | B1038 device result |
 | --- | --- | --- | --- |
-| Akai Force | ARM32 | 3.11.0 | Pending |
-| MPC One Gen2 | ARM64 | 3.11.0 | Pending |
+| Akai Force | ARM32 | 3.11.0 | Passed, 2027-01-01 |
+| MPC One Gen2 | ARM64 | 3.11.0 | Passed, 2027-01-01 |
 
 See [release metadata and checksum](release.json), [hardware status](hardware-tests.json) and the [test checklist in German](B1038-HW-test.md). Only confirmed, version-specific results belong in [tested.json](tested.json).
 
