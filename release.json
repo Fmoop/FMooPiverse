@@ -1,0 +1,44 @@
+{
+  "id": "fmoopiverse",
+  "name": "FMooPiverse",
+  "manufacturer": "FMooP",
+  "version": "1.0.1038",
+  "build": 1038,
+  "tag": "v1.0.1038",
+  "repo": "Fmoop/FMooPiverse",
+  "kind": "instrument",
+  "format": "vst2",
+  "uid": "FmPv",
+  "uid_hex": "466d5076",
+  "sdk": "1.2",
+  "source": "closed",
+  "license": "LicenseRef-Freeware",
+  "catalog_min_os": "3.10.1",
+  "external_plugin_support_required": true,
+  "hardware_only": true,
+  "factory_programs": 89,
+  "parameters": 1179,
+  "engines": {"ÜBEL&GEMEIN": 1038, "WAHN&SINN": 1015},
+  "effects": ["MewdyFX", "CreaturesX8"],
+  "screenshots": ["fmoopiverse.png", "fmoopiverse-wahn-sinn.png"],
+  "package": {
+    "file": "FMooPiverse-1.0.1038-mpc-sdk.zip",
+    "bytes": 44045760,
+    "sha256": "f6ffff84d3b185d7c739e25ef23f2b689d5ab77b16630893700d34a48f8ea019",
+    "folder": "FMooP - VST - FMooPiverse",
+    "binaries": [
+      {"device": "Akai Force", "arch": "armv7", "file": "VST/fmoopiverse-arm32.so", "sha256": "fc1e321983f0a88529db3a24113b2eac4a7e66d64dc62417be4577d2df3537bd"},
+      {"device": "MPC One Gen2", "arch": "aarch64", "file": "VST/fmoopiverse-arm64.so", "sha256": "aecd3dca8d316dea4da88fbec408b7bfc7e9d385a8eb8e9fea8e91cd51a58782"}
+    ]
+  },
+  "validation": {
+    "sdk_strict": {"errors": 0, "warnings": 0},
+    "catalog_check": {"armv7": "pass", "aarch64": "pass", "tools_commit": "db2f7915f5429a6da5e9e940f9d8a926c53d377c"},
+    "host": {"platform": "Linux x86_64", "seeds": [31, 84, 1034, 1234, 8080], "checks_passed_per_seed": 19, "checks_per_seed": 19},
+    "regression_vs_1_0_1037": {"identical_samples": 1093632, "identical_ui_renders": 58, "matching_automation_blocks": 2560},
+    "target_firmware": "3.11.0",
+    "hardware_validated": false,
+    "hardware_status": "hardware-tests.json",
+    "confirmed_tests": "tested.json"
+  }
+}

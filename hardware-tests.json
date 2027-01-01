@@ -1,0 +1,9 @@
+{
+  "manufacturer": "FMooP", "product": "FMooPiverse", "uid": "FmPv",
+  "version": "1.0.1038", "sdk": "1.2", "hardware_validated": false,
+  "protocol": "B1038-HW-test.md",
+  "tests": [
+    {"device":"Akai Force","target_firmware":"3.11.0","tested_firmware":null,"status":"pending","evidence":[]},
+    {"device":"MPC One Gen2","target_firmware":"3.11.0","tested_firmware":null,"status":"pending","evidence":[]}
+  ]
+}
