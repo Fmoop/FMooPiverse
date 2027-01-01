@@ -1,10 +1,19 @@
-# FMooPiverse
+# FMooPiverse 1.0.1038 (B1038)
 
 FMooPiverse by **FMooP** is a performance instrument for Akai Force and MPC One Gen2. Pair ÜBEL&GEMEIN or WAHN&SINN with MewdyFX or CreaturesX8, then play one of 89 factory programs or shape it with eight context-sensitive Q-Links.
 
 [Download B1038](https://github.com/Fmoop/FMooPiverse/releases/download/v1.0.1038/FMooPiverse-1.0.1038-mpc-sdk.zip) · [Release notes](https://github.com/Fmoop/FMooPiverse/releases/tag/v1.0.1038) · [Open MPC Catalog](https://open-mpc.github.io/p/fmoopiverse.html)
 
-**B1038 passed hardware tests on Akai Force and MPC One Gen2.** FMooP confirmed both results on January 1, 2027, with firmware 3.11.0. See the [device test records](tested.json).
+## Hardware status
+
+FMooP confirmed that **B1038 passed on both devices**. These results apply to FMooPiverse 1.0.1038 on firmware 3.11.0.
+
+| Device | Binary | Tested firmware | Test date | Result |
+| --- | --- | --- | --- | --- |
+| Akai Force | ARM32 | 3.11.0 | 2027-01-01 | Passed |
+| MPC One Gen2 | ARM64 | 3.11.0 | 2027-01-01 | Passed |
+
+[Catalog test records](tested.json) · [Hardware results](hardware-tests.json) · [Test checklist in German](B1038-HW-test.md)
 
 ![B1038 MAIN with the ÜBEL&GEMEIN macro controls and MewdyFX](fmoopiverse.png)
 
@@ -25,16 +34,11 @@ MAIN now mirrors the selected synth: two rows of encoders for ÜBEL&GEMEIN B1038
 
 ![B1038 MAIN with the WAHN&SINN faders and oscillator display](fmoopiverse-wahn-sinn.png)
 
-## Build and testing
+## Build and automated checks
 
 The SDK 1.2 instrument uses UID `FmPv`, 1,179 parameters and stereo output. The SDK validator and both OpenMPC package checks passed. Linux host tests do not establish performance on ARM devices.
 
-| Device | Binary | Tested firmware | B1038 device result |
-| --- | --- | --- | --- |
-| Akai Force | ARM32 | 3.11.0 | Passed, 2027-01-01 |
-| MPC One Gen2 | ARM64 | 3.11.0 | Passed, 2027-01-01 |
-
-See [release metadata and checksum](release.json), [hardware status](hardware-tests.json) and the [test checklist in German](B1038-HW-test.md). Only confirmed, version-specific results belong in [tested.json](tested.json).
+See the [release metadata and SDK ZIP checksum](release.json) for build details. The hardware results above are separate from the automated checks.
 
 ## License and support
 
